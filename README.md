@@ -1,9 +1,11 @@
-## Sales-Dashboard
+## Amazon-Sales-Dashboard-Beeskill-Internship
 
 
 
-1## Project Overview
+## 1 Project Overview
 This Sales Dashboard project provides insights into sales performance, revenue trends, customer behavior, and product profitability. The dashboard helps business users monitor key performance indicators (KPIs) and make data-driven decisions.
+
+
 ## 🎯2 Objectives
 
 - Track Total Sales, Profit, and Quantity Sold
@@ -11,6 +13,8 @@ This Sales Dashboard project provides insights into sales performance, revenue t
 - Identify top-performing products
 - Compare regional sales performance
 - Monitor customer purchasing behavior
+
+
 ## 📊 Dashboard Features
 
 - KPI Cards (Total Sales, Total Profit, Total Orders)
@@ -19,18 +23,23 @@ This Sales Dashboard project provides insights into sales performance, revenue t
 - Region-wise Sales Distribution
 - Top 10 Products by Revenue
 - Interactive Filters and Slicers
+
+
 ## 🛠3Tools Used
 
 - Microsoft Excel
 - Power BI
 - Power Query
 - DAX
+- SQL
 ## 📈 Key Insights
 
 - Identified the highest revenue-generating products
 - Analyzed seasonal sales patterns
 - Compared sales performance across regions
 - Discovered key profit-driving categories
+
+
 ## 📂 4 Dataset
 Sales dataset containing:
 
@@ -50,6 +59,8 @@ Sales dataset containing:
 - Data Visualization
 - KPI Development
 - Business Analysis
+
+
 ## 👨‍💻 6 Author
 Aspiring Data Analyst & Data Scientist
 Business Impact & insight
@@ -61,6 +72,8 @@ Business Impact & insight
 - Helped identify high-performing products contributing the most revenue.
 - Supported inventory planning by highlighting top-selling categories.
 - Assisted management in focusing on profitable regions and customer segments.
+
+
 ## 8 Key Insights
 
 - Sales were highest during peak seasonal periods, indicating opportunities for targeted promotions.
@@ -68,6 +81,8 @@ Business Impact & insight
 - Certain regions consistently outperformed others in both sales and profit.
 - Some products achieved high sales volume but delivered lower profit margins.
 - Customer purchasing patterns revealed opportunities for cross-selling and upselling strategies.
+
+
 ## 9 Recommendations
 
 - Increase marketing efforts for top-performing products.
@@ -78,7 +93,7 @@ Business Impact & insight
 
 
 
-8 Dashboard Overview:
+## 10 Dashboard Overview:
 
 Screenshot Consumer Analysis:https://github.com/Aliya-Warsia/Amazon-Sales-Dashboard-Beeskill-Internship/blob/main/Snapshot%20of%20Consumer%20Analysis.pn
 
