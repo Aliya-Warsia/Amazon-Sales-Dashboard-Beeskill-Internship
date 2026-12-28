@@ -78,4 +78,4 @@ Recommendations
 8 Dashboard Overview:
 
 8
-Screenshot: https://github.com/Aliya-Warsia/Sales-Dashboard/blob/main/Screenshot%202026-11-26%20135013.png
+Screenshot Consumer Analysis:
